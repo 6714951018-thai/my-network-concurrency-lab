@@ -48,8 +48,7 @@ python Asynchronous/Asynchronous.py
 ใช้ไลบรารี `threading` สร้าง Thread แยกสำหรับแต่ละ URL ทำให้เริ่มดาวน์โหลดงานถัดไปได้โดยไม่ต้องรอให้งานก่อนหน้าเสร็จ
 
 **ภาพผลลัพธ์การรัน:**
-
-![ผลลัพธ์ Multithreading](./Multithreading/result.png)
+<img width="970" height="170" alt="Screenshot 2026-12-11 122716" src="https://github.com/user-attachments/assets/548123db-7632-40a9-b726-adefabc8f965" />
 
 คำอธิบายภาพ: จากภาพด้านบน จะสังเกตเห็นว่าการพิมพ์ข้อความ Starting download สำหรับทุก URL เกิดขึ้นไล่เลี่ยกันทันที ซึ่งแสดงให้เห็นว่า Threads ได้ทำหน้าที่ทำงานขนานกันไปพร้อม ๆ กัน
 
@@ -59,7 +58,6 @@ python Asynchronous/Asynchronous.py
 ใช้ `asyncio` และ `aiohttp` จัดการงานที่ต้องรอข้อมูลจากเครือข่าย ระหว่างที่งานหนึ่งรอการตอบกลับ โปรแกรมจะสลับไปทำงานอื่นได้
 
 **ภาพผลลัพธ์การรัน:**
-
-![ผลลัพธ์ Asynchronous](./Asynchronous/result.png)
+<img width="640" height="152" alt="Screenshot 2026-12-11 123142" src="https://github.com/user-attachments/assets/a1f2e45f-ee8c-4a91-8ce5-feb0b1982f19" />
 
 คำอธิบายภาพ: โปรแกรมสามารถรันงานพร้อมกันได้โดยทำงานภายใต้ Event Loop ตัวเดียว ช่วยลดภาระการจัดสรรหน่วยความจำและ CPU ประสิทธิภาพสูงกว่าในการทำงานระดับที่ปริมาณ connection สูง
